@@ -32,37 +32,37 @@
    "todos": [
     {
      "title": "Reparador de Pontas Gloss com Silicones Ultra Luminosos Protege Contra Raios Solares e Anti-Frizz para Todos os Tipos de Cabelos Selando As Cutículas Brilho Alto Agressores Externos Textura Leve",
-     "price": "R$ 9,39",
+     "price": "R$ 12,00",
      "store": "Semélle",
      "img": "images/products/b4db042efdcc3be2.webp",
      "metrics": [
       [
        "Vendas/dia",
-       "3,5 mil"
+       "6,0 mil"
       ],
       [
        "Variação",
-       "23.31%"
+       "71.39%"
       ],
       [
        "Receita",
-       "R$33,3 mil"
+       "R$57,2 mil"
       ],
       [
        "GMV total",
-       "R$8,3 milhões"
+       "R$8,4 milhões"
       ]
      ],
      "detail": {
       "imgs": [
        "images/products/b4db042efdcc3be2.webp"
       ],
-      "rankRange": "4",
+      "rankRange": "1",
       "popularityIndex": "100",
-      "vendasTotais": "579,4 mil",
-      "gmvTotal": "R$8,3 milhões",
-      "numInfluencers": "20,6 mil",
-      "price": "R$ 9,39",
+      "vendasTotais": "585,5 mil",
+      "gmvTotal": "R$8,4 milhões",
+      "numInfluencers": "20,7 mil",
+      "price": "R$ 12,00",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
@@ -71,210 +71,44 @@
      "tiktok_url": "https://shop.tiktok.com/view/product/1731916815699052495?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Cordão de Luz Natal Pisca Pisca 100 Led 9m 8 Funções Fio Transparente",
-     "price": "R$ 14,63",
-     "store": "Neverdie Store.br",
-     "img": "images/products/085a6edd36e69cbd.jpg",
+     "title": "Máscara para Cílios Preta Efeito Volume Curvatura e Definição Boca Rosa",
+     "price": "R$ 69,90",
+     "store": "Boca Rosa BR",
+     "img": "images/products/42aff32585cc8003.webp",
      "metrics": [
       [
        "Vendas/dia",
-       "3,1 mil"
+       "4,3 mil"
       ],
       [
        "Variação",
-       "37.43%"
+       "258.91%"
       ],
       [
        "Receita",
-       "R$45,9 mil"
+       "R$216,1 mil"
       ],
       [
        "GMV total",
-       "R$4,3 milhões"
+       "R$881,0 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/085a6edd36e69cbd.jpg",
-       "images/products/6e49702d9f67bb3b.jpg",
-       "images/products/64cd00c69e54893b.jpg",
-       "images/products/47b4e4dc8f098de2.jpg",
-       "images/products/11c3b7beaf50e3ba.jpg"
+       "images/products/42aff32585cc8003.webp"
       ],
-      "rankRange": "14",
-      "popularityIndex": "100",
-      "vendasTotais": "343,2 mil",
-      "gmvTotal": "R$4,3 milhões",
-      "numInfluencers": "7,3 mil",
-      "price": "R$ 14,63",
+      "rankRange": "1941",
+      "popularityIndex": "30",
+      "vendasTotais": "21,4 mil",
+      "gmvTotal": "R$881,0 mil",
+      "numInfluencers": "683",
+      "price": "R$ 69,90",
       "frete": "From R$ 9,60",
       "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "10%",
-      "dataUpload": "2025-07-30"
+      "comissao": "10.5%",
+      "dataUpload": "2025-11-28"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1731916337736221947?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Tesoura de Cebolinha 5 Lâminas Aço Inox - Picar Ervas, Cebolinha, Hortelã, Cozinha Essencial",
-     "price": "R$ 12,80",
-     "store": "OIOI",
-     "img": "images/products/aa988cc41e09491d.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "3,0 mil"
-      ],
-      [
-       "Variação",
-       "362.77%"
-      ],
-      [
-       "Receita",
-       "R$57,8 mil"
-      ],
-      [
-       "GMV total",
-       "R$72,3 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/aa988cc41e09491d.webp"
-      ],
-      "rankRange": "3192",
-      "popularityIndex": "30",
-      "vendasTotais": "3,8 mil",
-      "gmvTotal": "R$72,3 mil",
-      "numInfluencers": "26",
-      "price": "R$ 12,80",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "12%",
-      "dataUpload": "2026-08-21"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1737119444716193212?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Kit Bermudas Dry Fit em Poliamida com Elastano [ Loja 2 ]",
-     "price": "R$ 18,99",
-     "store": "Delta Ecom",
-     "img": "images/products/b1b7029b56979068.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "2,7 mil"
-      ],
-      [
-       "Variação",
-       "7.12%"
-      ],
-      [
-       "Receita",
-       "R$52,6 mil"
-      ],
-      [
-       "GMV total",
-       "R$2,0 milhões"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/b1b7029b56979068.webp"
-      ],
-      "rankRange": "10",
-      "popularityIndex": "100",
-      "vendasTotais": "100,7 mil",
-      "gmvTotal": "R$2,0 milhões",
-      "numInfluencers": "3,4 mil",
-      "price": "R$ 18,99",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "17.5%",
-      "dataUpload": "2026-10-04"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1737811812863608396?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
-     "price": "R$ 17,52",
-     "store": "Sutileza Rosa",
-     "img": "images/products/f2a61dace6a9c655.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "2,4 mil"
-      ],
-      [
-       "Variação",
-       "1421.88%"
-      ],
-      [
-       "Receita",
-       "R$91,3 mil"
-      ],
-      [
-       "GMV total",
-       "R$5,1 milhões"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/f2a61dace6a9c655.webp"
-      ],
-      "rankRange": "9",
-      "popularityIndex": "100",
-      "vendasTotais": "106,4 mil",
-      "gmvTotal": "R$5,1 milhões",
-      "numInfluencers": "1,7 mil",
-      "price": "R$ 17,52",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "12.5%",
-      "dataUpload": "2026-04-20"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1735157970990630041?region=BR&locale=en&source=agency"
-    }
-   ],
-   "roupas": [
-    {
-     "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
-     "price": "R$ 17,52",
-     "store": "Sutileza Rosa",
-     "img": "images/products/f2a61dace6a9c655.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "2,4 mil"
-      ],
-      [
-       "Variação",
-       "1421.88%"
-      ],
-      [
-       "Receita",
-       "R$91,3 mil"
-      ],
-      [
-       "GMV total",
-       "R$5,1 milhões"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/f2a61dace6a9c655.webp"
-      ],
-      "rankRange": "9",
-      "popularityIndex": "100",
-      "vendasTotais": "106,4 mil",
-      "gmvTotal": "R$5,1 milhões",
-      "numInfluencers": "1,7 mil",
-      "price": "R$ 17,52",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "12.5%",
-      "dataUpload": "2026-04-20"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1735157970990630041?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1733384107331323544?region=BR&locale=en&source=agency"
     },
     {
      "title": "Kit Calcinhas Caneladas Femininas Confortáveis em Poliamida Premium Sem Costura e Cós Anatômico para Uso Diário Cores Variadas",
@@ -284,30 +118,30 @@
      "metrics": [
       [
        "Vendas/dia",
-       "2,2 mil"
+       "3,7 mil"
       ],
       [
        "Variação",
-       "-47.19%"
+       "71.58%"
       ],
       [
        "Receita",
-       "R$26,5 mil"
+       "R$45,6 mil"
       ],
       [
        "GMV total",
-       "R$303,3 mil"
+       "R$348,9 mil"
       ]
      ],
      "detail": {
       "imgs": [
        "images/products/4a41eb0dfa482ca0.jpg"
       ],
-      "rankRange": "200",
-      "popularityIndex": "57",
-      "vendasTotais": "16,8 mil",
-      "gmvTotal": "R$303,3 mil",
-      "numInfluencers": "312",
+      "rankRange": "22",
+      "popularityIndex": "100",
+      "vendasTotais": "20,6 mil",
+      "gmvTotal": "R$348,9 mil",
+      "numInfluencers": "346",
       "price": "R$ 12,11",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
@@ -317,176 +151,422 @@
      "tiktok_url": "https://shop.tiktok.com/view/product/1737693348015998738?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Soutien Sem Alças de Silicone: Invisível, Respirável e Reutilizável | Perfeito para Vestidos de Festa",
-     "price": "R$ 14,96",
-     "store": "ULINK MALL",
-     "img": "images/products/06d6d4f7b59fbaa6.webp",
+     "title": "Basic Whey Protein 1Kg",
+     "price": "R$ 61,82",
+     "store": "Growth_Supplements",
+     "img": "images/products/3a53729f15084828.webp",
      "metrics": [
       [
        "Vendas/dia",
-       "2,0 mil"
+       "3,2 mil"
       ],
       [
        "Variação",
-       "-10.86%"
+       "373.58%"
       ],
       [
        "Receita",
-       "R$29,3 mil"
+       "R$201,7 mil"
       ],
       [
        "GMV total",
-       "R$5,4 milhões"
+       "R$6,2 milhões"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/06d6d4f7b59fbaa6.webp",
-       "images/products/aa9011c565597463.jpg",
-       "images/products/012cfe54cfbbc1f0.jpg"
+       "images/products/3a53729f15084828.webp"
       ],
-      "rankRange": "2",
-      "popularityIndex": "100",
-      "vendasTotais": "351,9 mil",
-      "gmvTotal": "R$5,4 milhões",
-      "numInfluencers": "3,8 mil",
-      "price": "R$ 14,96",
-      "frete": "From R$ 9,60",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "8%",
-      "dataUpload": "2025-05-21"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1731363409967940920?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "REGATA FEMININA BÁSICA SUPLEX MODELAGEM JUSTA SEM MANGA GOLA REDONDA",
-     "price": "R$ 14,97",
-     "store": "Trama Urbana",
-     "img": "images/products/ec6860f81ec5cffc.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "1,6 mil"
-      ],
-      [
-       "Variação",
-       "-2.89%"
-      ],
-      [
-       "Receita",
-       "R$24,1 mil"
-      ],
-      [
-       "GMV total",
-       "R$250,4 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/ec6860f81ec5cffc.webp"
-      ],
-      "rankRange": "57",
-      "popularityIndex": "82",
-      "vendasTotais": "14,1 mil",
-      "gmvTotal": "R$250,4 mil",
-      "numInfluencers": "354",
-      "price": "R$ 14,97",
+      "rankRange": "179",
+      "popularityIndex": "58",
+      "vendasTotais": "90,6 mil",
+      "gmvTotal": "R$6,2 milhões",
+      "numInfluencers": "2,5 mil",
+      "price": "R$ 61,82",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-09-17"
+      "comissao": "5%",
+      "dataUpload": "2026-08-29"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1737506055628752127?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1737038635936548152?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Cinta Modeladora Elastique Feminina Redutora Mulher Fitness Abdominal",
-     "price": "R$ 16,91",
-     "store": "MUSA MODA INTIMA",
-     "img": "images/products/42610fc1e0d809a2.webp",
+     "title": "Kit 3 ou 2 Regata Feminina Slim - Alça Fina Tube Básica Alcinha Blusinha BFFwear",
+     "price": "R$ 24,37",
+     "store": "BFF wear",
+     "img": "images/products/d1988f518d171189.webp",
      "metrics": [
       [
        "Vendas/dia",
-       "1,5 mil"
+       "3,0 mil"
       ],
       [
        "Variação",
-       "61.15%"
+       "150.41%"
       ],
       [
        "Receita",
-       "R$25,5 mil"
+       "R$74,9 mil"
       ],
       [
        "GMV total",
-       "R$2,0 milhões"
+       "R$2,4 milhões"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/42610fc1e0d809a2.webp",
-       "images/products/1342f2ed7e439303.webp",
-       "images/products/2ffac530c530b942.webp",
-       "images/products/e23feac6bf475bd8.webp",
-       "images/products/2041378c3a45b91e.webp",
-       "images/products/fb3735a79cefc60c.webp",
-       "images/products/eb67fa66bcdfc3ee.webp",
-       "images/products/eb6b656d145e57c7.webp",
-       "images/products/ec3e0b1f8e706d38.webp"
+       "images/products/d1988f518d171189.webp"
       ],
-      "rankRange": "510",
-      "popularityIndex": "37",
-      "vendasTotais": "34,7 mil",
-      "gmvTotal": "R$2,0 milhões",
-      "numInfluencers": "387",
-      "price": "R$ 16,91",
+      "rankRange": "21",
+      "popularityIndex": "100",
+      "vendasTotais": "102,4 mil",
+      "gmvTotal": "R$2,4 milhões",
+      "numInfluencers": "6,3 mil",
+      "price": "R$ 24,37",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "11%",
+      "dataUpload": "2026-03-06"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1734458004516472052?region=BR&locale=en&source=agency"
+    }
+   ],
+   "roupas": [
+    {
+     "title": "Kit Calcinhas Caneladas Femininas Confortáveis em Poliamida Premium Sem Costura e Cós Anatômico para Uso Diário Cores Variadas",
+     "price": "R$ 12,11",
+     "store": "MUSA MODA INTIMA",
+     "img": "images/products/4a41eb0dfa482ca0.jpg",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "3,7 mil"
+      ],
+      [
+       "Variação",
+       "71.58%"
+      ],
+      [
+       "Receita",
+       "R$45,6 mil"
+      ],
+      [
+       "GMV total",
+       "R$348,9 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/4a41eb0dfa482ca0.jpg"
+      ],
+      "rankRange": "22",
+      "popularityIndex": "100",
+      "vendasTotais": "20,6 mil",
+      "gmvTotal": "R$348,9 mil",
+      "numInfluencers": "346",
+      "price": "R$ 12,11",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "10%",
-      "dataUpload": "2026-06-01"
+      "dataUpload": "2026-10-17"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1735720675398551314?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1737693348015998738?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Kit 3 ou 2 Regata Feminina Slim - Alça Fina Tube Básica Alcinha Blusinha BFFwear",
+     "price": "R$ 24,37",
+     "store": "BFF wear",
+     "img": "images/products/d1988f518d171189.webp",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "3,0 mil"
+      ],
+      [
+       "Variação",
+       "150.41%"
+      ],
+      [
+       "Receita",
+       "R$74,9 mil"
+      ],
+      [
+       "GMV total",
+       "R$2,4 milhões"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/d1988f518d171189.webp"
+      ],
+      "rankRange": "21",
+      "popularityIndex": "100",
+      "vendasTotais": "102,4 mil",
+      "gmvTotal": "R$2,4 milhões",
+      "numInfluencers": "6,3 mil",
+      "price": "R$ 24,37",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "11%",
+      "dataUpload": "2026-03-06"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1734458004516472052?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Shorts Modelador: Seu Aliado na Redução de Barriga - Cinta Feminina818",
+     "price": "R$ 23,52",
+     "store": "Rosa Vida",
+     "img": "images/products/a14dd884d909c7c2.jpg",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "2,8 mil"
+      ],
+      [
+       "Variação",
+       "562.06%"
+      ],
+      [
+       "Receita",
+       "R$66,4 mil"
+      ],
+      [
+       "GMV total",
+       "R$4,9 milhões"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/a14dd884d909c7c2.jpg",
+       "images/products/78fd09d92c0ad3eb.jpg",
+       "images/products/80681308417cfaa1.jpg",
+       "images/products/f764993945c666d8.jpg",
+       "images/products/f15fc93d391e718b.jpg",
+       "images/products/5e0b427e2dc6f665.jpg",
+       "images/products/29e47ca04109a961.jpg",
+       "images/products/f658d9ae57f69d1b.jpg",
+       "images/products/f599e60ef244efc9.jpg"
+      ],
+      "rankRange": "20",
+      "popularityIndex": "100",
+      "vendasTotais": "201,1 mil",
+      "gmvTotal": "R$4,9 milhões",
+      "numInfluencers": "5,1 mil",
+      "price": "R$ 23,52",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "15%",
+      "dataUpload": "2026-01-08"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1733383954969887896?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
+     "price": "R$ 17,52",
+     "store": "Sutileza Rosa",
+     "img": "images/products/f2a61dace6a9c655.webp",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "2,5 mil"
+      ],
+      [
+       "Variação",
+       "2.67%"
+      ],
+      [
+       "Receita",
+       "R$43,8 mil"
+      ],
+      [
+       "GMV total",
+       "R$5,1 milhões"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/f2a61dace6a9c655.webp"
+      ],
+      "rankRange": "6",
+      "popularityIndex": "100",
+      "vendasTotais": "108,9 mil",
+      "gmvTotal": "R$5,1 milhões",
+      "numInfluencers": "1,8 mil",
+      "price": "R$ 17,52",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "12.5%",
+      "dataUpload": "2026-04-20"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1735157970990630041?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
+     "price": "R$ 35,14",
+     "store": "Sutileza Rosa",
+     "img": "images/products/f67cbf2f98b45d75.jpg",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "2,1 mil"
+      ],
+      [
+       "Variação",
+       "62.39%"
+      ],
+      [
+       "Receita",
+       "R$29,5 mil"
+      ],
+      [
+       "GMV total",
+       "R$5,9 milhões"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/f67cbf2f98b45d75.jpg"
+      ],
+      "rankRange": "13",
+      "popularityIndex": "100",
+      "vendasTotais": "176,9 mil",
+      "gmvTotal": "R$5,9 milhões",
+      "numInfluencers": "2,9 mil",
+      "price": "R$ 35,14",
+      "frete": "From R$ 13,20",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "12%",
+      "dataUpload": "2025-12-27"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1733645254867846297?region=BR&locale=en&source=agency"
     }
    ],
    "beleza": [
     {
      "title": "Reparador de Pontas Gloss com Silicones Ultra Luminosos Protege Contra Raios Solares e Anti-Frizz para Todos os Tipos de Cabelos Selando As Cutículas Brilho Alto Agressores Externos Textura Leve",
-     "price": "R$ 9,39",
+     "price": "R$ 12,00",
      "store": "Semélle",
      "img": "images/products/b4db042efdcc3be2.webp",
      "metrics": [
       [
        "Vendas/dia",
-       "3,5 mil"
+       "6,0 mil"
       ],
       [
        "Variação",
-       "23.31%"
+       "71.39%"
       ],
       [
        "Receita",
-       "R$33,3 mil"
+       "R$57,2 mil"
       ],
       [
        "GMV total",
-       "R$8,3 milhões"
+       "R$8,4 milhões"
       ]
      ],
      "detail": {
       "imgs": [
        "images/products/b4db042efdcc3be2.webp"
       ],
-      "rankRange": "4",
+      "rankRange": "1",
       "popularityIndex": "100",
-      "vendasTotais": "579,4 mil",
-      "gmvTotal": "R$8,3 milhões",
-      "numInfluencers": "20,6 mil",
-      "price": "R$ 9,39",
+      "vendasTotais": "585,5 mil",
+      "gmvTotal": "R$8,4 milhões",
+      "numInfluencers": "20,7 mil",
+      "price": "R$ 12,00",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
       "dataUpload": "2025-12-18"
      },
      "tiktok_url": "https://shop.tiktok.com/view/product/1731916815699052495?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Máscara para Cílios Preta Efeito Volume Curvatura e Definição Boca Rosa",
+     "price": "R$ 69,90",
+     "store": "Boca Rosa BR",
+     "img": "images/products/42aff32585cc8003.webp",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "4,3 mil"
+      ],
+      [
+       "Variação",
+       "258.91%"
+      ],
+      [
+       "Receita",
+       "R$216,1 mil"
+      ],
+      [
+       "GMV total",
+       "R$881,0 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/42aff32585cc8003.webp"
+      ],
+      "rankRange": "1941",
+      "popularityIndex": "30",
+      "vendasTotais": "21,4 mil",
+      "gmvTotal": "R$881,0 mil",
+      "numInfluencers": "683",
+      "price": "R$ 69,90",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "10.5%",
+      "dataUpload": "2025-11-28"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1733384107331323544?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Protetor Solar L'Oréal Paris Solar Expertise Efeito Make-Up",
+     "price": "R$ 39,92",
+     "store": "L'Oréal Paris Brasil",
+     "img": "images/products/80a74ea47c5ff958.webp",
+     "metrics": [
+      [
+       "Vendas/dia",
+       "2,8 mil"
+      ],
+      [
+       "Variação",
+       "154.3%"
+      ],
+      [
+       "Receita",
+       "R$121,7 mil"
+      ],
+      [
+       "GMV total",
+       "R$9,3 milhões"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/80a74ea47c5ff958.webp",
+       "images/products/59c368459bd0358f.jpg",
+       "images/products/c542922de60da916.jpg",
+       "images/products/3a32c28d0666997e.jpg",
+       "images/products/827c27298ae984bd.jpg",
+       "images/products/59fe27fa44b44fe5.jpg",
+       "images/products/95b20f5eb82b6134.jpg"
+      ],
+      "rankRange": "138",
+      "popularityIndex": "61",
+      "vendasTotais": "170,2 mil",
+      "gmvTotal": "R$9,3 milhões",
+      "numInfluencers": "18,5 mil",
+      "price": "R$ 39,92",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "9%",
+      "dataUpload": "2025-09-23"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1732573193226061117?region=BR&locale=en&source=agency"
     },
     {
      "title": "Clareador para Axila e Virilha Creme Uniformizador iluminador Corporal e Íntimo - Clear Beauty",
@@ -496,233 +576,172 @@
      "metrics": [
       [
        "Vendas/dia",
-       "2,3 mil"
+       "2,6 mil"
       ],
       [
        "Variação",
-       "10.72%"
+       "12.58%"
       ],
       [
        "Receita",
-       "R$32,0 mil"
+       "R$60,1 mil"
       ],
       [
        "GMV total",
-       "R$6,6 milhões"
+       "R$6,7 milhões"
       ]
      ],
-     "detail": null,
+     "detail": {
+      "imgs": [
+       "images/products/97d4f92f12db8fe9.webp"
+      ],
+      "rankRange": "5",
+      "popularityIndex": "100",
+      "vendasTotais": "91,6 mil",
+      "gmvTotal": "R$6,7 milhões",
+      "numInfluencers": "1,3 mil",
+      "price": "R$ 22,80",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "10.5%",
+      "dataUpload": "2026-02-24"
+     },
      "tiktok_url": "https://shop.tiktok.com/view/product/1733626567189562598?region=BR&locale=en&source=agency"
     },
     {
-     "title": "TOYADENT PASTA DE DENTE ULTRAVIOLETA Limpeza eficiente 0 Adicionar pasta de dente",
-     "price": "R$ 18,08",
-     "store": "TOYA ORALCARE",
-     "img": "images/products/1c4d1ea40b2fa332.webp",
+     "title": "Popozuda Sérum Corporal com Niacinamida e Ácido Tranexâmico 30ml",
+     "price": "R$ 38,74",
+     "store": "Loja Popozuda",
+     "img": "images/products/5ff45abb469de382.jpg",
      "metrics": [
       [
        "Vendas/dia",
-       "2,1 mil"
+       "2,5 mil"
       ],
       [
        "Variação",
-       "-21.15%"
+       "21.46%"
       ],
       [
        "Receita",
-       "R$38,2 mil"
+       "R$96,3 mil"
       ],
       [
        "GMV total",
-       "R$6,3 milhões"
+       "R$5,9 milhões"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/1c4d1ea40b2fa332.webp"
+       "images/products/5ff45abb469de382.jpg",
+       "images/products/1782cbf5148da34f.webp",
+       "images/products/efae58cdd5860b50.webp",
+       "images/products/8f65317c3ec97894.webp",
+       "images/products/e06cc59410315723.webp",
+       "images/products/a4c18cc4f5c7c547.webp"
       ],
-      "rankRange": "1",
-      "popularityIndex": "100",
-      "vendasTotais": "313,4 mil",
-      "gmvTotal": "R$6,3 milhões",
-      "numInfluencers": "5,4 mil",
-      "price": "R$ 18,08",
-      "frete": "From R$ 10,80",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "12%",
-      "dataUpload": "2025-12-16"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1733570427443447182?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Protetor Solar Facial FPS 99 Toque Seco Antiolesidade Alta Proteção com Filtros Híbridos e Niacinamida para Proteção UVA/UVB Envy Skin Zencial",
-     "price": "R$ 48,17",
-     "store": "Zencial",
-     "img": "images/products/0b9b16a9074cc6d6.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "1,4 mil"
-      ],
-      [
-       "Variação",
-       "4327.27%"
-      ],
-      [
-       "Receita",
-       "R$70,3 mil"
-      ],
-      [
-       "GMV total",
-       "R$381,7 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/0b9b16a9074cc6d6.webp"
-      ],
-      "rankRange": "10k - 20k",
-      "popularityIndex": "30",
-      "vendasTotais": "2,5 mil",
-      "gmvTotal": "R$381,7 mil",
-      "numInfluencers": "2,1 mil",
-      "price": "R$ 48,17",
+      "rankRange": "45",
+      "popularityIndex": "90",
+      "vendasTotais": "134,2 mil",
+      "gmvTotal": "R$5,9 milhões",
+      "numInfluencers": "2,0 mil",
+      "price": "R$ 38,74",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "15%",
-      "dataUpload": "2026-10-27"
+      "comissao": "10%",
+      "dataUpload": "2026-06-02"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738212213116209115?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Máscara +Liso e Óleo de Argan 9ml",
-     "price": "R$ 24,99",
-     "store": "Lk Cosméticos profissional",
-     "img": "images/products/786970b7a42ca116.webp",
-     "metrics": [
-      [
-       "Vendas/dia",
-       "1,4 mil"
-      ],
-      [
-       "Variação",
-       "298.06%"
-      ],
-      [
-       "Receita",
-       "R$28,6 mil"
-      ],
-      [
-       "GMV total",
-       "R$249,5 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/786970b7a42ca116.webp"
-      ],
-      "rankRange": "233",
-      "popularityIndex": "52",
-      "vendasTotais": "12,0 mil",
-      "gmvTotal": "R$249,5 mil",
-      "numInfluencers": "210",
-      "price": "R$ 24,99",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-10-15"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1737960233763243042?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1735871409346282999?region=BR&locale=en&source=agency"
     }
    ]
   },
   "novos": {
    "todos": [
     {
-     "title": "『Super desconto』Oléo Capilar Óleo De Argan Herbal Hammam, Repara Cabelos Ressecados e Danificados",
-     "price": "R$ 0,50",
-     "store": "Focal",
-     "img": "images/products/88f3eeb3cea82c24.webp",
+     "title": "[ 80W Alta potência ] Ventilador de Teto LED Lâmpada E27 6 PásControle Remoto Bivolt Luminária ECO Bivolt",
+     "price": "R$ 48,80",
+     "store": "Tesouro",
+     "img": "images/products/edb0a7f2c4604829.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "4,7 mil"
+       "4,5 mil"
       ],
       [
        "Receita 3d",
-       "R$2,3 mil"
+       "R$209,9 mil"
       ],
       [
        "Vendas totais",
-       "4,7 mil"
+       "4,5 mil"
       ],
       [
        "GMV total",
-       "R$2,3 mil"
+       "R$209,9 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/88f3eeb3cea82c24.webp"
+       "images/products/edb0a7f2c4604829.webp"
       ],
-      "rankRange": "119",
-      "popularityIndex": "58",
-      "vendasTotais": "4,7 mil",
-      "gmvTotal": "R$2,3 mil",
-      "numInfluencers": "177",
-      "price": "R$ 0,50",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-11-26"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738624701624321146?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "￼Kit até 30 Marmitas Potes 800ml com Travas Laterais Transparentes Colorido BPA FREE Alimentos organizadores de congelador PLASTICOS Transparente",
-     "price": "R$ 12,00",
-     "store": "PoliBrasil",
-     "img": "images/products/964a294a5736b505.webp",
-     "metrics": [
-      [
-       "Vendas 3d",
-       "2,0 mil"
-      ],
-      [
-       "Receita 3d",
-       "R$25,5 mil"
-      ],
-      [
-       "Vendas totais",
-       "2,0 mil"
-      ],
-      [
-       "GMV total",
-       "R$25,5 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/964a294a5736b505.webp"
-      ],
-      "rankRange": "40k - 50k",
+      "rankRange": "100k - 150k",
       "popularityIndex": "30",
-      "vendasTotais": "2,0 mil",
-      "gmvTotal": "R$25,5 mil",
-      "numInfluencers": "16",
-      "price": "R$ 12,00",
+      "vendasTotais": "4,5 mil",
+      "gmvTotal": "R$209,9 mil",
+      "numInfluencers": "149",
+      "price": "R$ 48,80",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738416555455973243?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738771964437628264?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Cobre Leito Slim 3 Peças - Cores Variadas",
-     "price": "R$ 19,90",
-     "store": "Casa Klie",
-     "img": "images/products/24ad8922e6ecc109.webp",
+     "title": "Shorts de Linho Feminino Cintura Alta com Bolso e Elástico Tecido Premium Conforto Elegância e Praticidade - P ao G3 Plus",
+     "price": "R$ 29,99",
+     "store": "Sm fashion confeccoes",
+     "img": "images/products/8964a2760fd3563a.webp",
+     "metrics": [
+      [
+       "Vendas 3d",
+       "1,9 mil"
+      ],
+      [
+       "Receita 3d",
+       "R$61,9 mil"
+      ],
+      [
+       "Vendas totais",
+       "1,9 mil"
+      ],
+      [
+       "GMV total",
+       "R$61,9 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/8964a2760fd3563a.webp"
+      ],
+      "rankRange": "1708",
+      "popularityIndex": "30",
+      "vendasTotais": "1,9 mil",
+      "gmvTotal": "R$61,9 mil",
+      "numInfluencers": "38",
+      "price": "R$ 29,99",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-11-27"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738784831717869003?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Processador de alimentos elétrico em aço inoxidável (2/3 litros, 100V/220V, 4 lâminas); recipiente removível para facilitar a limpeza",
+     "price": "R$ 69,49",
+     "store": "LinzaTk",
+     "img": "images/products/76b4ba3d2044b3df.webp",
      "metrics": [
       [
        "Vendas 3d",
@@ -730,517 +749,517 @@
       ],
       [
        "Receita 3d",
-       "R$35,3 mil"
+       "R$149,9 mil"
       ],
       [
        "Vendas totais",
-       "1,8 mil"
+       "1,6 mil"
       ],
       [
        "GMV total",
-       "R$41,6 mil"
+       "R$149,9 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/24ad8922e6ecc109.webp"
+       "images/products/76b4ba3d2044b3df.webp"
+      ],
+      "rankRange": "70k - 80k",
+      "popularityIndex": "30",
+      "vendasTotais": "1,6 mil",
+      "gmvTotal": "R$149,9 mil",
+      "numInfluencers": "47",
+      "price": "R$ 69,49",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-11-27"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738764777087076176?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "de Ar Quente com Íons Negativos 3 em 1, Seca Alisa e Enrola, Funciona em Úmido e Seco, 1200W Secagem Rápida, Anti-Queimadura, Modeladora de Doméstica, Fácil de Usar para Iniciantes Kit Boby Brushing Raquete Flex Chocolate",
+     "price": "R$ 36,41",
+     "store": "OasisBrasil",
+     "img": "images/products/08e0613dedfc2d67.webp",
+     "metrics": [
+      [
+       "Vendas 3d",
+       "1,0 mil"
+      ],
+      [
+       "Receita 3d",
+       "R$39,0 mil"
+      ],
+      [
+       "Vendas totais",
+       "1,5 mil"
+      ],
+      [
+       "GMV total",
+       "R$57,0 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/08e0613dedfc2d67.webp"
       ],
       "rankRange": "5k - 10k",
       "popularityIndex": "30",
-      "vendasTotais": "1,8 mil",
-      "gmvTotal": "R$41,6 mil",
-      "numInfluencers": "44",
-      "price": "R$ 19,90",
+      "vendasTotais": "1,5 mil",
+      "gmvTotal": "R$57,0 mil",
+      "numInfluencers": "10",
+      "price": "R$ 36,41",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738719418818659540?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738667698326111662?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Calça Feminina Pantalona Wide Leg Serena Alfaiataria Cintura Alta Elegante Moda Casual",
-     "price": "R$ 15,30",
-     "store": "MimiFashionStore01",
-     "img": "images/products/8a9aea7bf61084e5.webp",
+     "title": "Kit Coala Chá Branco Combo Perfumado - Brinde 1 Passa Fácil Zulu Perfumes + 1 Home Spray +1 Difusor + 1 Sabonete + Limpador Concentrado 120 ml",
+     "price": "R$ 341,10",
+     "store": "Loja Coala",
+     "img": "images/products/72b2e70d60dffe00.jpg",
      "metrics": [
       [
        "Vendas 3d",
-       "1,1 mil"
+       "934"
       ],
       [
        "Receita 3d",
-       "R$17,8 mil"
+       "R$215,6 mil"
       ],
       [
        "Vendas totais",
-       "1,1 mil"
+       "934"
       ],
       [
        "GMV total",
-       "R$17,8 mil"
+       "R$215,6 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/8a9aea7bf61084e5.webp"
+       "images/products/72b2e70d60dffe00.jpg"
       ],
-      "rankRange": "4663",
+      "rankRange": "5k - 10k",
       "popularityIndex": "30",
-      "vendasTotais": "1,1 mil",
-      "gmvTotal": "R$17,8 mil",
-      "numInfluencers": "38",
-      "price": "R$ 15,30",
+      "vendasTotais": "934",
+      "gmvTotal": "R$215,6 mil",
+      "numInfluencers": "81",
+      "price": "R$ 341,10",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738764594168628696?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Ventilador de Teto com Luz LED 52cm Bocal E27 Controle Remoto Timer 3 Velocidades 3 Cores de Luz Motor DC Silencioso Reversível Quarto Sala Cozinha",
-     "price": "R$ 58,95",
-     "store": "Champions Home",
-     "img": "images/products/a7471de23266cae7.webp",
-     "metrics": [
-      [
-       "Vendas 3d",
-       "721"
-      ],
-      [
-       "Receita 3d",
-       "R$27,9 mil"
-      ],
-      [
-       "Vendas totais",
-       "721"
-      ],
-      [
-       "GMV total",
-       "R$27,9 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/a7471de23266cae7.webp"
-      ],
-      "rankRange": "20k - 30k",
-      "popularityIndex": "30",
-      "vendasTotais": "721",
-      "gmvTotal": "R$27,9 mil",
-      "numInfluencers": "22",
-      "price": "R$ 58,95",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-11-26"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738765873723573872?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738783926379120021?region=BR&locale=en&source=agency"
     }
    ],
    "roupas": [
     {
-     "title": "Calça Feminina Pantalona Wide Leg Serena Alfaiataria Cintura Alta Elegante Moda Casual",
-     "price": "R$ 15,30",
-     "store": "MimiFashionStore01",
-     "img": "images/products/8a9aea7bf61084e5.webp",
+     "title": "Shorts de Linho Feminino Cintura Alta com Bolso e Elástico Tecido Premium Conforto Elegância e Praticidade - P ao G3 Plus",
+     "price": "R$ 29,99",
+     "store": "Sm fashion confeccoes",
+     "img": "images/products/8964a2760fd3563a.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "1,1 mil"
+       "1,9 mil"
       ],
       [
        "Receita 3d",
-       "R$17,8 mil"
+       "R$61,9 mil"
       ],
       [
        "Vendas totais",
-       "1,1 mil"
+       "1,9 mil"
       ],
       [
        "GMV total",
-       "R$17,8 mil"
+       "R$61,9 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/8a9aea7bf61084e5.webp"
+       "images/products/8964a2760fd3563a.webp"
       ],
-      "rankRange": "4663",
+      "rankRange": "1708",
       "popularityIndex": "30",
-      "vendasTotais": "1,1 mil",
-      "gmvTotal": "R$17,8 mil",
+      "vendasTotais": "1,9 mil",
+      "gmvTotal": "R$61,9 mil",
       "numInfluencers": "38",
-      "price": "R$ 15,30",
+      "price": "R$ 29,99",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738764594168628696?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738784831717869003?region=BR&locale=en&source=agency"
     },
     {
-     "title": "shorts muito lindo Femininas em Vários Cores com Cintura Elástica e Botões Decorativos para Estilo Casual",
-     "price": "R$ 22,99",
-     "store": "ELEGANZA DI LUSSO",
-     "img": "images/products/0f0e6b5ebbbce361.webp",
+     "title": "Short Feminino Marrante Sensorial Confortavel feminino com bolsos Elegante Casual cor Lisa Premium",
+     "price": "R$ 69,90",
+     "store": "CLOSET DA ZOÉ",
+     "img": "images/products/ab2d89d92285648c.jpg",
      "metrics": [
       [
        "Vendas 3d",
-       "556"
+       "699"
       ],
       [
        "Receita 3d",
-       "R$12,4 mil"
+       "R$15,1 mil"
       ],
       [
        "Vendas totais",
-       "556"
+       "699"
       ],
       [
        "GMV total",
-       "R$12,4 mil"
+       "R$15,1 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/0f0e6b5ebbbce361.webp"
-      ],
-      "rankRange": "20k - 30k",
-      "popularityIndex": "30",
-      "vendasTotais": "556",
-      "gmvTotal": "R$12,4 mil",
-      "numInfluencers": "38",
-      "price": "R$ 22,99",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-11-26"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738672611419784425?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "MACAQUINHO FEMININO ALFAIATARIA ALCINHA SEM BOJO E AMARRAÇÃO NO PESCOÇO ELEGANTE E CONFORTÁVEL",
-     "price": "R$ 32,68",
-     "store": "A4 Modas",
-     "img": "images/products/cdd3889fd66d7342.webp",
-     "metrics": [
-      [
-       "Vendas 3d",
-       "216"
-      ],
-      [
-       "Receita 3d",
-       "R$5,9 mil"
-      ],
-      [
-       "Vendas totais",
-       "284"
-      ],
-      [
-       "GMV total",
-       "R$7,8 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/cdd3889fd66d7342.webp"
+       "images/products/ab2d89d92285648c.jpg"
       ],
       "rankRange": "10k - 20k",
       "popularityIndex": "30",
-      "vendasTotais": "284",
-      "gmvTotal": "R$7,8 mil",
-      "numInfluencers": "9",
-      "price": "R$ 32,68",
+      "vendasTotais": "699",
+      "gmvTotal": "R$15,1 mil",
+      "numInfluencers": "11",
+      "price": "R$ 69,90",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738340656085435884?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738779091563021842?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Body Feminino Assimétrico Drapeado Um Ombro Só Com Ajuste Perfeito E Tecido Encorpado Não Transparente",
-     "price": "R$ 19,00",
-     "store": "Vendas da loja:17",
-     "img": "images/products/74f33409239ea3e7.webp",
+     "title": "Kit 3 ou 5 Pijamas Femininos Adulto Baby Doll em Poliéster com Estampas Variadas, Leve e Confortável",
+     "price": "R$ 59,99",
+     "store": "Discreta",
+     "img": "images/products/5299ae5a3e690fba.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "137"
+       "537"
       ],
       [
        "Receita 3d",
-       "R$2,6 mil"
+       "R$21,2 mil"
       ],
       [
        "Vendas totais",
-       "137"
+       "537"
       ],
       [
        "GMV total",
-       "R$2,6 mil"
+       "R$21,2 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/74f33409239ea3e7.webp"
+       "images/products/5299ae5a3e690fba.webp"
       ],
-      "rankRange": "100k - 150k",
+      "rankRange": "10k - 20k",
       "popularityIndex": "30",
-      "vendasTotais": "137",
-      "gmvTotal": "R$2,6 mil",
-      "numInfluencers": "2",
-      "price": "R$ 19,00",
+      "vendasTotais": "537",
+      "gmvTotal": "R$21,2 mil",
+      "numInfluencers": "19",
+      "price": "R$ 59,99",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738655783034783211?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738785245973087944?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Macaquinho Feminino Alcinha Fitness Politec Slim Suplex Premium Zero Transparecia Para Treinar na Academia ou Dia a Dia",
-     "price": "R$ 149,00",
-     "store": "FEDERAL BLACK",
-     "img": "images/products/4606ddf068f12e75.webp",
+     "title": "CONJUNTO LIMBER COM BOJO TECIDO SENSORRIAL IDEAL PARA JANTAR ENCONTROS E FESTAS PARA FIM DO ANO",
+     "price": "R$ 74,40",
+     "store": "Trevo Company",
+     "img": "images/products/7a5ea150cb631487.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "133"
+       "217"
       ],
       [
        "Receita 3d",
-       "R$16,9 mil"
+       "R$15,7 mil"
       ],
       [
        "Vendas totais",
-       "133"
+       "217"
       ],
       [
        "GMV total",
-       "R$16,9 mil"
+       "R$15,7 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/4606ddf068f12e75.webp"
+       "images/products/7a5ea150cb631487.webp"
       ],
-      "rankRange": "20k - 30k",
+      "rankRange": "10k - 20k",
       "popularityIndex": "30",
-      "vendasTotais": "133",
-      "gmvTotal": "R$16,9 mil",
-      "numInfluencers": "4",
-      "price": "R$ 149,00",
+      "vendasTotais": "217",
+      "gmvTotal": "R$15,7 mil",
+      "numInfluencers": "36",
+      "price": "R$ 74,40",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738772208687875826?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738656248789828846?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Moça Prosa Vestido Íris Feminino Curto Estampado Tropicais Com Alças Fina e Modelagem Soltinha para Verão",
+     "price": "R$ 14,00",
+     "store": "Moca Prosa",
+     "img": "images/products/c6d712309a0401dc.webp",
+     "metrics": [
+      [
+       "Vendas 3d",
+       "169"
+      ],
+      [
+       "Receita 3d",
+       "R$5,5 mil"
+      ],
+      [
+       "Vendas totais",
+       "169"
+      ],
+      [
+       "GMV total",
+       "R$5,5 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/c6d712309a0401dc.webp"
+      ],
+      "rankRange": "10k - 20k",
+      "popularityIndex": "30",
+      "vendasTotais": "169",
+      "gmvTotal": "R$5,5 mil",
+      "numInfluencers": "8",
+      "price": "R$ 14,00",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-11-27"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738778238792074350?region=BR&locale=en&source=agency"
     }
    ],
    "beleza": [
     {
-     "title": "『Super desconto』Oléo Capilar Óleo De Argan Herbal Hammam, Repara Cabelos Ressecados e Danificados",
-     "price": "R$ 0,50",
-     "store": "Focal",
-     "img": "images/products/88f3eeb3cea82c24.webp",
+     "title": "de Ar Quente com Íons Negativos 3 em 1, Seca Alisa e Enrola, Funciona em Úmido e Seco, 1200W Secagem Rápida, Anti-Queimadura, Modeladora de Doméstica, Fácil de Usar para Iniciantes Kit Boby Brushing Raquete Flex Chocolate",
+     "price": "R$ 36,41",
+     "store": "OasisBrasil",
+     "img": "images/products/08e0613dedfc2d67.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "4,7 mil"
+       "1,0 mil"
       ],
       [
        "Receita 3d",
-       "R$2,3 mil"
+       "R$39,0 mil"
       ],
       [
        "Vendas totais",
-       "4,7 mil"
+       "1,5 mil"
       ],
       [
        "GMV total",
-       "R$2,3 mil"
+       "R$57,0 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/88f3eeb3cea82c24.webp"
+       "images/products/08e0613dedfc2d67.webp"
       ],
-      "rankRange": "119",
-      "popularityIndex": "58",
-      "vendasTotais": "4,7 mil",
-      "gmvTotal": "R$2,3 mil",
-      "numInfluencers": "177",
-      "price": "R$ 0,50",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-11-26"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738624701624321146?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Kit 1 Caixas Cílios Postiços em Tufo Newshow 20P/30P/40P/50P‑0.07 D Mix 9‑14mm Extensão Olhar Volume",
-     "price": "R$ 11,22",
-     "store": "Glovida",
-     "img": "images/products/3d6a65f819b2c4c1.webp",
-     "metrics": [
-      [
-       "Vendas 3d",
-       "219"
-      ],
-      [
-       "Receita 3d",
-       "R$2,3 mil"
-      ],
-      [
-       "Vendas totais",
-       "248"
-      ],
-      [
-       "GMV total",
-       "R$2,6 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/3d6a65f819b2c4c1.webp"
-      ],
-      "rankRange": "30k - 40k",
+      "rankRange": "5k - 10k",
       "popularityIndex": "30",
-      "vendasTotais": "248",
-      "gmvTotal": "R$2,6 mil",
-      "numInfluencers": "1",
-      "price": "R$ 11,22",
+      "vendasTotais": "1,5 mil",
+      "gmvTotal": "R$57,0 mil",
+      "numInfluencers": "10",
+      "price": "R$ 36,41",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738658061105398913?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738667698326111662?region=BR&locale=en&source=agency"
     },
     {
-     "title": "【Black Friday】Óleo Capilar de Argan Herbal Hammam Hair Sérum de Crescimento, Nutrição Intensa, Hidratação Profunda, Brilho Intenso, Controle do Frizz e Reparação dos Fios Ressecados",
-     "price": "R$ 4,60",
-     "store": "Silva Ferramentas",
-     "img": "images/products/1f3a2964c6503994.webp",
+     "title": "Kit Chillicake Fran By Franciny Ehlke",
+     "price": "R$ 38,74",
+     "store": "Ikesaki Cosméticos",
+     "img": "images/products/a4888162326c8ba1.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "185"
+       "203"
       ],
       [
        "Receita 3d",
-       "R$851"
+       "R$7,8 mil"
       ],
       [
        "Vendas totais",
-       "185"
+       "249"
       ],
       [
        "GMV total",
-       "R$851"
+       "R$9,6 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/1f3a2964c6503994.webp"
+       "images/products/a4888162326c8ba1.webp"
       ],
       "rankRange": "10k - 20k",
       "popularityIndex": "30",
-      "vendasTotais": "185",
-      "gmvTotal": "R$851",
-      "numInfluencers": "22",
-      "price": "R$ 4,60",
+      "vendasTotais": "249",
+      "gmvTotal": "R$9,6 mil",
+      "numInfluencers": "13",
+      "price": "R$ 38,74",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738624825992840631?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738655732697171180?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Suporte Organizador para Lâminas de Barbear | Porta Lâminas",
-     "price": "R$ 14,90",
-     "store": "DRAK ULTILIDADES",
-     "img": "images/products/b62a2373ab61b240.jpg",
+     "title": "Kit Franciny Ehlke Bride Gloss + Iluminador + Blush",
+     "price": "R$ 144,90",
+     "store": "Ikesaki Cosméticos",
+     "img": "images/products/b02b3e75adc0697a.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "105"
+       "109"
       ],
       [
        "Receita 3d",
-       "R$1,5 mil"
+       "R$8,1 mil"
       ],
       [
        "Vendas totais",
-       "105"
+       "109"
       ],
       [
        "GMV total",
-       "R$1,5 mil"
+       "R$8,1 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/b62a2373ab61b240.jpg"
+       "images/products/b02b3e75adc0697a.webp"
+      ],
+      "rankRange": "60k - 70k",
+      "popularityIndex": "30",
+      "vendasTotais": "109",
+      "gmvTotal": "R$8,1 mil",
+      "numInfluencers": "15",
+      "price": "R$ 144,90",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-11-27"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1738655917856752876?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Aplicadores Descartáveis de Gloss 50 Peças Flocagem PP Plástico Pincel Lábio Pronto para Uso MAQUIAGEM CORES SORTIDO!",
+     "price": "R$ 5,99",
+     "store": "ESTRELA LUA 248",
+     "img": "images/products/d90d885184d509a5.webp",
+     "metrics": [
+      [
+       "Vendas 3d",
+       "100"
+      ],
+      [
+       "Receita 3d",
+       "R$599"
+      ],
+      [
+       "Vendas totais",
+       "100"
+      ],
+      [
+       "GMV total",
+       "R$599"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/d90d885184d509a5.webp"
       ],
       "rankRange": "30k - 40k",
       "popularityIndex": "30",
-      "vendasTotais": "105",
-      "gmvTotal": "R$1,5 mil",
+      "vendasTotais": "100",
+      "gmvTotal": "R$599",
       "numInfluencers": "1",
-      "price": "R$ 14,90",
+      "price": "R$ 5,99",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1737540462098089075?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1737239406272546322?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Kit 6 Esmaltes em Gel Magnéticos Coleção Doce Sonho 12ml - Fan Nails",
-     "price": "R$ 99,90",
-     "store": "Espaço das Divas",
-     "img": "images/products/f5aa4048873f36c9.webp",
+     "title": "Kit Esponjas de Maquiagem Beleza, Vários Formatos e Cores, Esponja para Base",
+     "price": "R$ 13,46",
+     "store": "Brilho Puro",
+     "img": "images/products/5ce647f797432783.webp",
      "metrics": [
       [
        "Vendas 3d",
-       "105"
+       "82"
       ],
       [
        "Receita 3d",
-       "R$9,3 mil"
+       "R$1,1 mil"
       ],
       [
        "Vendas totais",
-       "105"
+       "82"
       ],
       [
        "GMV total",
-       "R$9,3 mil"
+       "R$1,1 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/f5aa4048873f36c9.webp"
+       "images/products/5ce647f797432783.webp"
       ],
       "rankRange": "30k - 40k",
       "popularityIndex": "30",
-      "vendasTotais": "105",
-      "gmvTotal": "R$9,3 mil",
-      "numInfluencers": "6",
-      "price": "R$ 99,90",
+      "vendasTotais": "82",
+      "gmvTotal": "R$1,1 mil",
+      "numInfluencers": "4",
+      "price": "R$ 13,46",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
-      "dataUpload": "2026-11-26"
+      "dataUpload": "2026-11-27"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1738764581491738411?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1737909125321885561?region=BR&locale=en&source=agency"
     }
    ]
   },
@@ -1248,37 +1267,37 @@
    "todos": [
     {
      "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
-     "price": "R$ 14,06",
+     "price": "R$ 35,14",
      "store": "Karoll Sousa",
      "img": "images/products/f67cbf2f98b45d75.jpg",
      "metrics": [
       [
        "Vendas",
-       "3,3 mil"
+       "3,5 mil"
       ],
       [
        "GMV",
-       "R$90,4 mil"
+       "R$97,3 mil"
       ],
       [
        "Views",
-       "1,7 milhão"
+       "2,0 milhões"
       ],
       [
        "Curtidas",
-       "8,6 mil"
+       "10,7 mil"
       ]
      ],
      "detail": {
       "imgs": [
        "images/products/f67cbf2f98b45d75.jpg"
       ],
-      "rankRange": "11",
+      "rankRange": "13",
       "popularityIndex": "100",
-      "vendasTotais": "174,8 mil",
+      "vendasTotais": "176,9 mil",
       "gmvTotal": "R$5,9 milhões",
       "numInfluencers": "2,9 mil",
-      "price": "R$ 14,06",
+      "price": "R$ 35,14",
       "frete": "From R$ 13,20",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
@@ -1287,88 +1306,8 @@
      "tiktok_url": "https://shop.tiktok.com/view/product/1733645254867846297?region=BR&locale=en&source=agency"
     },
     {
-     "title": "Hidrabene Protetor solar facial fps 70 Uniformizador",
-     "price": "R$ 13,07",
-     "store": "Beth",
-     "img": "images/products/cece43e7b0fd5577.jpg",
-     "metrics": [
-      [
-       "Vendas",
-       "2,6 mil"
-      ],
-      [
-       "GMV",
-       "R$64,1 mil"
-      ],
-      [
-       "Views",
-       "2,0 milhões"
-      ],
-      [
-       "Curtidas",
-       "26,8 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/cece43e7b0fd5577.jpg"
-      ],
-      "rankRange": "12",
-      "popularityIndex": "100",
-      "vendasTotais": "357,5 mil",
-      "gmvTotal": "R$10,7 milhões",
-      "numInfluencers": "16,6 mil",
-      "price": "R$ 13,07",
-      "frete": "From R$ 27,25",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "12%",
-      "dataUpload": "2025-07-13"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1731665066105865445?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Máscara Mais Liso 250g + Brinde",
-     "price": "R$ 20,99",
-     "store": "Bruna Maranhão",
-     "img": "images/products/7a4385920b8ef483.webp",
-     "metrics": [
-      [
-       "Vendas",
-       "2,5 mil"
-      ],
-      [
-       "GMV",
-       "R$51,5 mil"
-      ],
-      [
-       "Views",
-       "655,4 mil"
-      ],
-      [
-       "Curtidas",
-       "7,3 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/7a4385920b8ef483.webp"
-      ],
-      "rankRange": "16",
-      "popularityIndex": "100",
-      "vendasTotais": "103,8 mil",
-      "gmvTotal": "R$2,1 milhões",
-      "numInfluencers": "2,2 mil",
-      "price": "R$ 20,99",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "11%",
-      "dataUpload": "2026-08-05"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1736895861109392736?region=BR&locale=en&source=agency"
-    },
-    {
      "title": "Cortina de LED 3M 300 Luz 8 Modos Iluminação Luzes Fada Fadas USB Para Decorações De Festa",
-     "price": "R$ 12,00",
+     "price": "R$ 29,09",
      "store": "user1470349163704",
      "img": "images/products/87e1a34bde43c1bc.webp",
      "metrics": [
@@ -1378,15 +1317,15 @@
       ],
       [
        "GMV",
-       "R$47,0 mil"
+       "R$46,8 mil"
       ],
       [
        "Views",
-       "2,2 milhões"
+       "3,3 milhões"
       ],
       [
        "Curtidas",
-       "13,4 mil"
+       "18,0 mil"
       ]
      ],
      "detail": {
@@ -1395,10 +1334,10 @@
       ],
       "rankRange": "3",
       "popularityIndex": "100",
-      "vendasTotais": "65,0 mil",
-      "gmvTotal": "R$1,4 milhão",
-      "numInfluencers": "507",
-      "price": "R$ 12,00",
+      "vendasTotais": "73,7 mil",
+      "gmvTotal": "R$1,6 milhão",
+      "numInfluencers": "532",
+      "price": "R$ 29,09",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "-",
@@ -1407,80 +1346,160 @@
      "tiktok_url": "https://shop.tiktok.com/view/product/1734147015117145909?region=BR&locale=en&source=agency"
     },
     {
-     "title": "TOYADENT PASTA DE DENTE ULTRAVIOLETA Limpeza eficiente 0 Adicionar pasta de dente",
-     "price": "R$ 18,08",
-     "store": "ujaozinn",
-     "img": "images/products/1c4d1ea40b2fa332.webp",
+     "title": "Mini Ventilador De Mão Portátil Refrigeração De Gelo",
+     "price": "R$ 19,41",
+     "store": "Talissa Loreto",
+     "img": "images/products/b832b8abdd8dc9b7.webp",
      "metrics": [
       [
        "Vendas",
-       "1,9 mil"
+       "1,7 mil"
       ],
       [
        "GMV",
-       "R$34,5 mil"
+       "R$29,8 mil"
       ],
       [
        "Views",
-       "846,1 mil"
+       "1,8 milhão"
       ],
       [
        "Curtidas",
-       "4,6 mil"
+       "35,4 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/1c4d1ea40b2fa332.webp"
+       "images/products/b832b8abdd8dc9b7.webp"
       ],
-      "rankRange": "1",
-      "popularityIndex": "100",
-      "vendasTotais": "313,4 mil",
-      "gmvTotal": "R$6,3 milhões",
-      "numInfluencers": "5,4 mil",
-      "price": "R$ 18,08",
-      "frete": "From R$ 10,80",
+      "rankRange": "418",
+      "popularityIndex": "35",
+      "vendasTotais": "3,4 mil",
+      "gmvTotal": "R$62,9 mil",
+      "numInfluencers": "47",
+      "price": "R$ 19,41",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-11-06"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1737810814405936503?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Body Splash Feminino Árabe Amber Royale 100ml by Primacial - Perfume Oriental Amadeirada",
+     "price": "R$ 18,43",
+     "store": "Cristiano Marcondes",
+     "img": "images/products/84754b0338ef9bb5.webp",
+     "metrics": [
+      [
+       "Vendas",
+       "1,6 mil"
+      ],
+      [
+       "GMV",
+       "R$30,2 mil"
+      ],
+      [
+       "Views",
+       "596,4 mil"
+      ],
+      [
+       "Curtidas",
+       "25,7 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/84754b0338ef9bb5.webp"
+      ],
+      "rankRange": "270",
+      "popularityIndex": "50",
+      "vendasTotais": "171,5 mil",
+      "gmvTotal": "R$3,5 milhões",
+      "numInfluencers": "5,1 mil",
+      "price": "R$ 18,43",
+      "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
-      "dataUpload": "2025-12-16"
+      "dataUpload": "2026-03-18"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1733570427443447182?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1734697355718395125?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
+     "price": "R$ 17,52",
+     "store": "monica.fitnes",
+     "img": "images/products/f2a61dace6a9c655.webp",
+     "metrics": [
+      [
+       "Vendas",
+       "1,6 mil"
+      ],
+      [
+       "GMV",
+       "R$48,4 mil"
+      ],
+      [
+       "Views",
+       "1,2 milhão"
+      ],
+      [
+       "Curtidas",
+       "5,0 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/f2a61dace6a9c655.webp"
+      ],
+      "rankRange": "6",
+      "popularityIndex": "100",
+      "vendasTotais": "108,9 mil",
+      "gmvTotal": "R$5,1 milhões",
+      "numInfluencers": "1,8 mil",
+      "price": "R$ 17,52",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "12.5%",
+      "dataUpload": "2026-04-20"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1735157970990630041?region=BR&locale=en&source=agency"
     }
    ],
    "roupas": [
     {
      "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
-     "price": "R$ 14,06",
+     "price": "R$ 35,14",
      "store": "Karoll Sousa",
      "img": "images/products/f67cbf2f98b45d75.jpg",
      "metrics": [
       [
        "Vendas",
-       "3,3 mil"
+       "3,5 mil"
       ],
       [
        "GMV",
-       "R$90,4 mil"
+       "R$97,3 mil"
       ],
       [
        "Views",
-       "1,7 milhão"
+       "2,0 milhões"
       ],
       [
        "Curtidas",
-       "8,6 mil"
+       "10,7 mil"
       ]
      ],
      "detail": {
       "imgs": [
        "images/products/f67cbf2f98b45d75.jpg"
       ],
-      "rankRange": "11",
+      "rankRange": "13",
       "popularityIndex": "100",
-      "vendasTotais": "174,8 mil",
+      "vendasTotais": "176,9 mil",
       "gmvTotal": "R$5,9 milhões",
       "numInfluencers": "2,9 mil",
-      "price": "R$ 14,06",
+      "price": "R$ 35,14",
       "frete": "From R$ 13,20",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
@@ -1491,35 +1510,35 @@
     {
      "title": "Sutiã sexy sem costura com fecho frontal - sem armação confortável ideal para exercícios físicos e uso diário 9303",
      "price": "R$ 17,52",
-     "store": "Lais Stefany",
+     "store": "monica.fitnes",
      "img": "images/products/f2a61dace6a9c655.webp",
      "metrics": [
       [
        "Vendas",
-       "1,5 mil"
+       "1,6 mil"
       ],
       [
        "GMV",
-       "R$43,7 mil"
+       "R$48,4 mil"
       ],
       [
        "Views",
-       "1,1 milhão"
+       "1,2 milhão"
       ],
       [
        "Curtidas",
-       "4,7 mil"
+       "5,0 mil"
       ]
      ],
      "detail": {
       "imgs": [
        "images/products/f2a61dace6a9c655.webp"
       ],
-      "rankRange": "9",
+      "rankRange": "6",
       "popularityIndex": "100",
-      "vendasTotais": "106,4 mil",
+      "vendasTotais": "108,9 mil",
       "gmvTotal": "R$5,1 milhões",
-      "numInfluencers": "1,7 mil",
+      "numInfluencers": "1,8 mil",
       "price": "R$ 17,52",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
@@ -1529,214 +1548,241 @@
      "tiktok_url": "https://shop.tiktok.com/view/product/1735157970990630041?region=BR&locale=en&source=agency"
     },
     {
-     "title": "HM MODA Short alfaiataria simples feminina com bolso frontal , de ziper por lado Shorts Casuais E Confortáveis Shorts Casuais Da Moda",
-     "price": "R$ 14,49",
-     "store": "Jhenifer Farias",
-     "img": "images/products/73d3fa707f69e69b.webp",
+     "title": "KIT 2 Blusa Feminina Regata Gola Boba Suplex Premium Regata Drapeada Blusinha Regata Verão Camisa",
+     "price": "R$ 35,83",
+     "store": "Helô Lima",
+     "img": "images/products/e3bb2537b4d9d5e0.jpg",
      "metrics": [
       [
        "Vendas",
-       "1,2 mil"
+       "1,0 mil"
       ],
       [
        "GMV",
-       "R$30,7 mil"
+       "R$39,0 mil"
       ],
       [
        "Views",
-       "3,3 milhões"
+       "1,1 milhão"
       ],
       [
        "Curtidas",
-       "32,2 mil"
+       "4,2 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/73d3fa707f69e69b.webp"
+       "images/products/e3bb2537b4d9d5e0.jpg"
       ],
-      "rankRange": "1132",
-      "popularityIndex": "30",
-      "vendasTotais": "7,2 mil",
-      "gmvTotal": "R$200,1 mil",
-      "numInfluencers": "81",
-      "price": "R$ 14,49",
-      "frete": "From R$ 9,60",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "10%",
-      "dataUpload": "2026-01-18"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1731991319250175959?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "CONJUNTO DE REGATA Y SHORT",
-     "price": "R$ 24,99",
-     "store": "Bruu 💗",
-     "img": "images/products/73bb2a2ff3091d30.webp",
-     "metrics": [
-      [
-       "Vendas",
-       "1,1 mil"
-      ],
-      [
-       "GMV",
-       "R$44,2 mil"
-      ],
-      [
-       "Views",
-       "723,3 mil"
-      ],
-      [
-       "Curtidas",
-       "10,2 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/73bb2a2ff3091d30.webp",
-       "images/products/07b754900fd6c8f5.webp",
-       "images/products/0b7a1feba902aa0d.webp",
-       "images/products/b1c87f8c3c25fd06.webp",
-       "images/products/08262f4c4a6ef3d4.webp",
-       "images/products/3f9225812ae2730a.webp",
-       "images/products/caf45b05e78b8fda.webp",
-       "images/products/b3e46245542e8302.webp"
-      ],
-      "rankRange": "169",
-      "popularityIndex": "59",
-      "vendasTotais": "25,2 mil",
-      "gmvTotal": "R$936,1 mil",
-      "numInfluencers": "1,9 mil",
-      "price": "R$ 24,99",
-      "frete": "From R$ 10,80",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "-",
-      "dataUpload": "2026-03-15"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1734438048619529939?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "SHINY DIARY Cinta Modeladora Dupla Camada com 6 Fileiras e Ajuste Confortável",
-     "price": "R$ 36,77",
-     "store": "Augusta Maciel⚡",
-     "img": "images/products/b9f55aadaa6b4ddd.webp",
-     "metrics": [
-      [
-       "Vendas",
-       "937"
-      ],
-      [
-       "GMV",
-       "R$101,3 mil"
-      ],
-      [
-       "Views",
-       "595,9 mil"
-      ],
-      [
-       "Curtidas",
-       "9,2 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/b9f55aadaa6b4ddd.webp",
-       "images/products/7dd0928a798e857f.webp",
-       "images/products/96eb60ccef42aec5.webp",
-       "images/products/d181debe8289a5b0.webp",
-       "images/products/801b2251306f934e.webp",
-       "images/products/8985b1260754b109.webp",
-       "images/products/7bf49df9d5665072.webp",
-       "images/products/9d8ef8185af66642.webp"
-      ],
-      "rankRange": "62",
-      "popularityIndex": "80",
-      "vendasTotais": "83,7 mil",
-      "gmvTotal": "R$6,5 milhões",
-      "numInfluencers": "1,2 mil",
-      "price": "R$ 36,77",
+      "rankRange": "260",
+      "popularityIndex": "50",
+      "vendasTotais": "18,0 mil",
+      "gmvTotal": "R$586,3 mil",
+      "numInfluencers": "1,5 mil",
+      "price": "R$ 35,83",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "12%",
-      "dataUpload": "2026-05-21"
+      "comissao": "-",
+      "dataUpload": "2026-08-09"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1735641783252386926?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1736865460727678267?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Calça Pantalona Alfaiataria Cintura Alta e com Bolso Laterais Wide Leg Social",
+     "price": "R$ 36,80",
+     "store": "Closet da Ariane ✨",
+     "img": "images/products/fc3a18c10f0928e3.webp",
+     "metrics": [
+      [
+       "Vendas",
+       "983"
+      ],
+      [
+       "GMV",
+       "R$36,1 mil"
+      ],
+      [
+       "Views",
+       "808,8 mil"
+      ],
+      [
+       "Curtidas",
+       "5,0 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/fc3a18c10f0928e3.webp"
+      ],
+      "rankRange": "373",
+      "popularityIndex": "40",
+      "vendasTotais": "10,9 mil",
+      "gmvTotal": "R$520,4 mil",
+      "numInfluencers": "373",
+      "price": "R$ 36,80",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-04-03"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1734955468567315759?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Kit Calça Wide Leg Pantalona Bolsos + Regata Blusa Plus Feminino Elegante Meia Estação",
+     "price": "R$ 25,50",
+     "store": "Closet da Jade",
+     "img": "images/products/9e55c058925f2a55.webp",
+     "metrics": [
+      [
+       "Vendas",
+       "901"
+      ],
+      [
+       "GMV",
+       "R$37,1 mil"
+      ],
+      [
+       "Views",
+       "632,7 mil"
+      ],
+      [
+       "Curtidas",
+       "8,3 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/9e55c058925f2a55.webp"
+      ],
+      "rankRange": "486",
+      "popularityIndex": "42",
+      "vendasTotais": "22,7 mil",
+      "gmvTotal": "R$1,2 milhão",
+      "numInfluencers": "1,4 mil",
+      "price": "R$ 25,50",
+      "frete": "0",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2026-04-08"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1734492838918128665?region=BR&locale=en&source=agency"
     }
    ],
    "beleza": [
     {
-     "title": "Hidrabene Protetor solar facial fps 70 Uniformizador",
-     "price": "R$ 13,07",
-     "store": "Beth",
-     "img": "images/products/cece43e7b0fd5577.jpg",
+     "title": "Body Splash Feminino Árabe Amber Royale 100ml by Primacial - Perfume Oriental Amadeirada",
+     "price": "R$ 18,43",
+     "store": "Cristiano Marcondes",
+     "img": "images/products/84754b0338ef9bb5.webp",
      "metrics": [
       [
        "Vendas",
-       "2,6 mil"
+       "1,6 mil"
       ],
       [
        "GMV",
-       "R$64,1 mil"
+       "R$30,2 mil"
       ],
       [
        "Views",
-       "2,0 milhões"
+       "596,4 mil"
       ],
       [
        "Curtidas",
-       "26,8 mil"
+       "25,7 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/cece43e7b0fd5577.jpg"
+       "images/products/84754b0338ef9bb5.webp"
       ],
-      "rankRange": "12",
-      "popularityIndex": "100",
-      "vendasTotais": "357,5 mil",
-      "gmvTotal": "R$10,7 milhões",
-      "numInfluencers": "16,6 mil",
-      "price": "R$ 13,07",
-      "frete": "From R$ 27,25",
+      "rankRange": "270",
+      "popularityIndex": "50",
+      "vendasTotais": "171,5 mil",
+      "gmvTotal": "R$3,5 milhões",
+      "numInfluencers": "5,1 mil",
+      "price": "R$ 18,43",
+      "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
-      "dataUpload": "2025-07-13"
+      "dataUpload": "2026-03-18"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1731665066105865445?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1734697355718395125?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "BTX Orghanic Premium 300g - Plancton Professional",
+     "price": "R$ 32,15",
+     "store": "Cabrall",
+     "img": "images/products/744e4b65d11e677c.webp",
+     "metrics": [
+      [
+       "Vendas",
+       "1,4 mil"
+      ],
+      [
+       "GMV",
+       "R$46,0 mil"
+      ],
+      [
+       "Views",
+       "1,7 milhão"
+      ],
+      [
+       "Curtidas",
+       "9,8 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/744e4b65d11e677c.webp"
+      ],
+      "rankRange": "84",
+      "popularityIndex": "70",
+      "vendasTotais": "36,9 mil",
+      "gmvTotal": "R$1,3 milhão",
+      "numInfluencers": "260",
+      "price": "R$ 32,15",
+      "frete": "From R$ 10,80",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "-",
+      "dataUpload": "2025-10-13"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1731763576694802131?region=BR&locale=en&source=agency"
     },
     {
      "title": "Máscara Mais Liso 250g + Brinde",
-     "price": "R$ 20,99",
+     "price": "R$ 19,99",
      "store": "Bruna Maranhão",
      "img": "images/products/7a4385920b8ef483.webp",
      "metrics": [
       [
        "Vendas",
-       "2,5 mil"
+       "1,3 mil"
       ],
       [
        "GMV",
-       "R$51,5 mil"
+       "R$28,3 mil"
       ],
       [
        "Views",
-       "655,4 mil"
+       "439,2 mil"
       ],
       [
        "Curtidas",
-       "7,3 mil"
+       "5,2 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/7a4385920b8ef483.webp"
+       "images/products/7a4385920b8ef483.webp",
+       "images/products/5a4cf4e384b019c0.webp"
       ],
-      "rankRange": "16",
+      "rankRange": "14",
       "popularityIndex": "100",
       "vendasTotais": "103,8 mil",
       "gmvTotal": "R$2,1 milhões",
       "numInfluencers": "2,2 mil",
-      "price": "R$ 20,99",
+      "price": "R$ 19,99",
       "frete": "0",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "11%",
@@ -1745,137 +1791,89 @@
      "tiktok_url": "https://shop.tiktok.com/view/product/1736895861109392736?region=BR&locale=en&source=agency"
     },
     {
-     "title": "TOYADENT PASTA DE DENTE ULTRAVIOLETA Limpeza eficiente 0 Adicionar pasta de dente",
-     "price": "R$ 18,08",
-     "store": "ujaozinn",
-     "img": "images/products/1c4d1ea40b2fa332.webp",
+     "title": "Clareador para Axila e Virilha Creme Uniformizador iluminador Corporal e Íntimo - Clear Beauty",
+     "price": "R$ 22,80",
+     "store": "letii.cossta",
+     "img": "images/products/97d4f92f12db8fe9.webp",
      "metrics": [
       [
        "Vendas",
-       "1,9 mil"
+       "1,3 mil"
       ],
       [
        "GMV",
-       "R$34,5 mil"
+       "R$40,6 mil"
       ],
       [
        "Views",
-       "846,1 mil"
+       "1,6 milhão"
       ],
       [
        "Curtidas",
-       "4,6 mil"
+       "8,5 mil"
       ]
      ],
      "detail": {
       "imgs": [
-       "images/products/1c4d1ea40b2fa332.webp"
+       "images/products/97d4f92f12db8fe9.webp"
       ],
-      "rankRange": "1",
+      "rankRange": "5",
       "popularityIndex": "100",
-      "vendasTotais": "313,4 mil",
-      "gmvTotal": "R$6,3 milhões",
-      "numInfluencers": "5,4 mil",
-      "price": "R$ 18,08",
-      "frete": "From R$ 10,80",
+      "vendasTotais": "91,6 mil",
+      "gmvTotal": "R$6,7 milhões",
+      "numInfluencers": "1,3 mil",
+      "price": "R$ 22,80",
+      "frete": "From R$ 9,60",
+      "tipoLogistica": "Logística oficial transfronteiriça",
+      "comissao": "10.5%",
+      "dataUpload": "2026-02-24"
+     },
+     "tiktok_url": "https://shop.tiktok.com/view/product/1733626567189562598?region=BR&locale=en&source=agency"
+    },
+    {
+     "title": "Hidrabene Protetor solar facial fps 70 Uniformizador",
+     "price": "R$ 13,07",
+     "store": "Ella",
+     "img": "images/products/cece43e7b0fd5577.jpg",
+     "metrics": [
+      [
+       "Vendas",
+       "1,3 mil"
+      ],
+      [
+       "GMV",
+       "R$31,3 mil"
+      ],
+      [
+       "Views",
+       "884,4 mil"
+      ],
+      [
+       "Curtidas",
+       "12,4 mil"
+      ]
+     ],
+     "detail": {
+      "imgs": [
+       "images/products/cece43e7b0fd5577.jpg",
+       "images/products/4b2cdfac563c1bb1.webp",
+       "images/products/02c7b7eb0f4e7b29.webp"
+      ],
+      "rankRange": "15",
+      "popularityIndex": "100",
+      "vendasTotais": "361,0 mil",
+      "gmvTotal": "R$10,8 milhões",
+      "numInfluencers": "16,6 mil",
+      "price": "R$ 13,07",
+      "frete": "From R$ 27,25",
       "tipoLogistica": "Logística oficial transfronteiriça",
       "comissao": "12%",
-      "dataUpload": "2025-12-16"
+      "dataUpload": "2025-07-13"
      },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1733570427443447182?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Iluminador de Virilhas e Axilas - LAVID Porcelana Dérmica 100g",
-     "price": "R$ 29,03",
-     "store": "Martins",
-     "img": "images/products/8999cca567b32ae2.webp",
-     "metrics": [
-      [
-       "Vendas",
-       "1,9 mil"
-      ],
-      [
-       "GMV",
-       "R$55,9 mil"
-      ],
-      [
-       "Views",
-       "2,1 milhões"
-      ],
-      [
-       "Curtidas",
-       "13,9 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/8999cca567b32ae2.webp",
-       "images/products/5f05101d5a0c52ce.webp",
-       "images/products/495f7c2060fed4b5.webp",
-       "images/products/f2107ccd028e35a7.webp",
-       "images/products/306fdf26c74eefc9.webp",
-       "images/products/38279e8d7e0638f7.webp"
-      ],
-      "rankRange": "26",
-      "popularityIndex": "100",
-      "vendasTotais": "92,1 mil",
-      "gmvTotal": "R$2,6 milhões",
-      "numInfluencers": "2,6 mil",
-      "price": "R$ 29,03",
-      "frete": "0",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "19%",
-      "dataUpload": "2026-03-26"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1734717720842045229?region=BR&locale=en&source=agency"
-    },
-    {
-     "title": "Creme Lisa Bumbum Bio Soft 120g",
-     "price": "R$ 17,58",
-     "store": "Aaninha 💋",
-     "img": "images/products/3f7c676d7b5a232e.webp",
-     "metrics": [
-      [
-       "Vendas",
-       "1,4 mil"
-      ],
-      [
-       "GMV",
-       "R$25,9 mil"
-      ],
-      [
-       "Views",
-       "2,2 milhões"
-      ],
-      [
-       "Curtidas",
-       "21,9 mil"
-      ]
-     ],
-     "detail": {
-      "imgs": [
-       "images/products/3f7c676d7b5a232e.webp",
-       "images/products/e9283a72c0eb12a1.webp",
-       "images/products/1c53b44bc298cc92.webp",
-       "images/products/e50278dd44bbd47d.webp",
-       "images/products/0f75f9ccdfdf3dc5.webp",
-       "images/products/f617ba71d7a15bc4.webp"
-      ],
-      "rankRange": "112",
-      "popularityIndex": "68",
-      "vendasTotais": "140,9 mil",
-      "gmvTotal": "R$2,7 milhões",
-      "numInfluencers": "3,5 mil",
-      "price": "R$ 17,58",
-      "frete": "From R$ 10,10",
-      "tipoLogistica": "Logística oficial transfronteiriça",
-      "comissao": "17%",
-      "dataUpload": "2025-09-15"
-     },
-     "tiktok_url": "https://shop.tiktok.com/view/product/1731459375780627557?region=BR&locale=en&source=agency"
+     "tiktok_url": "https://shop.tiktok.com/view/product/1731665066105865445?region=BR&locale=en&source=agency"
     }
    ]
   }
  },
- "last_updated": "28/11/2026"
+ "last_updated": "29/11/2026"
 }
